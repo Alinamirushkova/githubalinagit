@@ -1,0 +1,6 @@
+Alina Miruškova
+1.Mis on bool'ei algebra?
+2.Mis on Excel?
+3.Kuna kasutatakse while funktsiooni?
+4.Nimeta kolm programmerimise keelt.
+5.Kuidas saab GIT CMD lahti teha arvutis?
