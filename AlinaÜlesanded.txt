@@ -3,4 +3,4 @@ Alina Miruškova
 2.Mis on Excel? Excel on tabelarvutussüsteem.
 3.Kuna kasutatakse while funktsiooni? Läheb kuni peatatakse.
 4.Nimeta kolm programmerimise keelt. Python, Java, C++.
-5.Kuidas saab GIT CMD lahti teha arvutis?
+5.Kuidas saab GIT CMD lahti teha arvutis? Otsid windowsi searchist.
