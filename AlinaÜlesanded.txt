@@ -2,5 +2,5 @@ Alina Miruškova
 1.Mis on bool'ei algebra? 0 ja 1 abil kasutades tehteid
 2.Mis on Excel? Excel on tabelarvutussüsteem.
 3.Kuna kasutatakse while funktsiooni? Läheb kuni peatatakse.
-4.Nimeta kolm programmerimise keelt.
+4.Nimeta kolm programmerimise keelt. Python, Java, C++.
 5.Kuidas saab GIT CMD lahti teha arvutis?
