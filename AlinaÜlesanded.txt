@@ -1,5 +1,5 @@
 Alina Miruškova
-1.Mis on bool'ei algebra?
+1.Mis on bool'ei algebra? matemaatika haru, kus tegeletakse väärtustega, mis on kas tõesed (TRUE / 1) või väärad (FALSE / 0)
 2.Mis on Excel?
 3.Kuna kasutatakse while funktsiooni?
 4.Nimeta kolm programmerimise keelt.
