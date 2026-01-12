@@ -3,4 +3,4 @@ Alina Miruškova
 2.Mis on Excel? tabelarvutusprogramm
 3.Kuna kasutatakse while funktsiooni? kui soovitakse mingit tegevust korrata seni, kuni teatud tingimus on tõene.
 4.Nimeta kolm programmerimise keelt. Python, Javascript, Java
-5.Kuidas saab GIT CMD lahti teha arvutis?
+5.Kuidas saab GIT CMD lahti teha arvutis? kasutades klahve windows + s ja otsi cmd
